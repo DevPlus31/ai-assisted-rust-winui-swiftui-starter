@@ -24,9 +24,9 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 thiserror = "2"
 uniffi = "0.32"
-windows-link = "0.100"
+windows-link = "0.101"
 # Declarative WinUI 3 for the Windows sample shell (examples/windows-app).
-windows-reactor = "0.100"
+windows-reactor = "0.101"
 tempfile = "3"
 # File intelligence — all local, no network-capable dependencies.
 blake3 = "1.8"
