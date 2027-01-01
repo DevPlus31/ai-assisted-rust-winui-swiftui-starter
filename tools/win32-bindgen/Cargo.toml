@@ -9,4 +9,4 @@ publish = false
 [workspace]
 
 [dependencies]
-windows-bindgen = "0.100"
+windows-bindgen = "0.104"
